@@ -1,0 +1,138 @@
+#EXTM3U
+
+<!-- ================= BANGLADESH NEWS & GENERAL ================= -->
+#EXTINF:-1 tvg-id="1" group-title="Bangladesh News" tvg-name="BTV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1778082545894.png",1. BTV
+https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/index.m3u8
+
+#EXTINF:-1 tvg-id="2" group-title="Bangladesh News" tvg-name="Somoy TV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1735560559088.png",2. Somoy TV
+https://owrcovcrpy.gpcdn.net/bpk-tv/1702/output/index.m3u8
+
+#EXTINF:-1 tvg-id="3" group-title="Bangladesh News" tvg-name="Jamuna TV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1735560213832.png",3. Jamuna TV
+https://owrcovcrpy.gpcdn.net/bpk-tv/1701/output/index.m3u8
+
+#EXTINF:-1 tvg-id="4" group-title="Bangladesh News" tvg-name="Ekattor HD" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1739963327549.png",4. Ekattor HD
+https://owrcovcrpy.gpcdn.net/bpk-tv/1705/output/index.m3u8
+
+#EXTINF:-1 tvg-id="5" group-title="Bangladesh News" tvg-name="Channel 24 HD" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/173556516924.png",5. Channel 24 HD
+https://owrcovcrpy.gpcdn.net/bpk-tv/1703/output/index.m3u8
+
+#EXTINF:-1 tvg-id="6" group-title="Bangladesh News" tvg-name="Independent TV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1778087037971.png",6. Independent TV
+https://owrcovcrpy.gpcdn.net/bpk-tv/1704/output/index.m3u8
+
+#EXTINF:-1 tvg-id="7" group-title="Bangladesh News" tvg-name="DBC News HD" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1770186306600.png",7. DBC News HD
+https://owrcovcrpy.gpcdn.net/bpk-tv/1728/output/index.m3u8
+
+#EXTINF:-1 tvg-id="8" group-title="Bangladesh News" tvg-name="ATN News" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1739962961772.png",8. ATN News
+https://owrcovcrpy.gpcdn.net/bpk-tv/1706/output/index.m3u8
+
+#EXTINF:-1 tvg-id="9" group-title="Bangladesh News" tvg-name="News 24 HD" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1770186895850.png",9. News 24 HD
+https://owrcovcrpy.gpcdn.net/bpk-tv/1708/output/index.m3u8
+
+#EXTINF:-1 tvg-id="10" group-title="Bangladesh News" tvg-name="Ekhon TV",10. Ekhon TV
+https://bldcmprod-cdn.toffeelive.com/cdn/live/ekhon_tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="11" group-title="Bangladesh News" tvg-name="NTV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1735560841094.png",11. NTV
+https://owrcovcrpy.gpcdn.net/bpk-tv/1716/output/index.m3u8
+
+#EXTINF:-1 tvg-id="12" group-title="Bangladesh News" tvg-name="Channel I HD" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1740567626692.png",12. Channel I HD
+https://owrcovcrpy.gpcdn.net/bpk-tv/1723/output/index.m3u8
+
+#EXTINF:-1 tvg-id="13" group-title="Bangladesh News" tvg-name="Bangla Vision" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1735561344354.png",13. Bangla Vision
+https://owrcovcrpy.gpcdn.net/bpk-tv/1715/output/index.m3u8
+
+#EXTINF:-1 tvg-id="14" group-title="Bangladesh News" tvg-name="Maasranga TV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1773680325498.png",14. Maasranga TV
+https://owrcovcrpy.gpcdn.net/bpk-tv/1722/output/index.m3u8
+
+#EXTINF:-1 tvg-id="15" group-title="Bangladesh News" tvg-name="Deepto TV HD" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1742713000749.png",15. Deepto TV HD
+https://owrcovcrpy.gpcdn.net/bpk-tv/1711/output/index.m3u8
+
+#EXTINF:-1 tvg-id="16" group-title="Bangladesh News" tvg-name="Ekushey TV",16. Ekushey TV
+http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
+
+#EXTINF:-1 tvg-id="17" group-title="Bangladesh News" tvg-name="MY TV",17. MY TV
+https://mytvbangla.com/0.m3u8
+
+#EXTINF:-1 tvg-id="18" group-title="Bangladesh News" tvg-name="Gazi TV",18. Gazi TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="19" group-title="Bangladesh News" tvg-name="RTV (720p)",19. RTV (720p)
+http://tvsen5.aynascope.net/RtvHD/index.m3u8
+
+#EXTINF:-1 tvg-id="20" group-title="Bangladesh News" tvg-name="Green TV",20. Green TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="21" group-title="Bangladesh News" tvg-name="Nexus TV",21. Nexus TV
+https://bldcmprod-cdn.toffeelive.com/cdn/live/nexus_tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="22" group-title="Bangladesh News" tvg-name="Desh TV",22. Desh TV
+https://bldcmprod-cdn.toffeelive.com/cdn/live/desh_tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="23" group-title="Bangladesh News" tvg-name="Asian TV",23. Asian TV
+https://bldcmprod-cdn.toffeelive.com/cdn/live/asian_tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="24" group-title="Bangladesh News" tvg-name="Mohona TV",24. Mohona TV
+https://bldcmprod-cdn.toffeelive.com/cdn/live/mohona_tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="25" group-title="Bangladesh News" tvg-name="Bijoy TV",25. Bijoy TV
+https://bldcmprod-cdn.toffeelive.com/cdn/live/bijoytv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="26" group-title="Bangladesh News" tvg-name="Ananda TV",26. Ananda TV
+https://bldcmprod-cdn.toffeelive.com/cdn/live/anandatv/playlist.m3u8
+
+
+<!-- ================= ENTERTAINMENT CHANNELS ================= -->
+#EXTINF:-1 tvg-id="27" group-title="Entertainment" tvg-name="Star Jalsha SD",27. Star Jalsha
+http://premiumtvs.space/live/1Aoen7elp5/IgMJ60tmAa/8540.ts
+
+#EXTINF:-1 tvg-id="28" group-title="Entertainment" tvg-name="Zee Bangla",28. Zee Bangla
+https://bldcmprod-cdn.toffeelive.com/cdn/live/zee_bangla/playlist.m3u8
+
+#EXTINF:-1 tvg-id="29" group-title="Entertainment" tvg-name="Colors Bangla",29. Colors Bangla
+https://bldcmprod-cdn.toffeelive.com/cdn/live/colors_bangla/playlist.m3u8
+
+#EXTINF:-1 tvg-id="30" group-title="Entertainment" tvg-name="Sony Aath",30. Sony Aath
+https://bldcmprod-cdn.toffeelive.com/cdn/live/sonyaath/playlist.m3u8
+
+#EXTINF:-1 tvg-id="31" group-title="Entertainment" tvg-name="Enter10 Bangla",31. Enter10 Bangla
+https://cdn-4.pishow.tv/live/969/master.m3u8
+
+#EXTINF:-1 tvg-id="32" group-title="Entertainment" tvg-name="AAKASH AATH",32. AAKASH AATH
+https://cdn-4.pishow.tv/live/969/master.m3u8
+
+#EXTINF:-1 tvg-id="33" group-title="Entertainment" tvg-name="Zee Bangla Cinema",33. Zee Bangla Cinema
+https://bldcmprod-cdn.toffeelive.com/cdn/live/zee_bangla_cinema/playlist.m3u8
+
+#EXTINF:-1 tvg-id="34" group-title="Entertainment" tvg-name="Sony MAX HD",34. Sony MAX HD
+https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_max_hd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="35" group-title="Entertainment" tvg-name="Sony MAX",35. Sony MAX
+https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_max/playlist.m3u8
+
+#EXTINF:-1 tvg-id="36" group-title="Entertainment" tvg-name="Sony MAX 2",36. Sony MAX 2
+https://bldcmprod-cdn.toffeelive.com/cdn/live/sonymax_2/playlist.m3u8
+
+
+<!-- ================= CARTOON CHANNELS ================= -->
+#EXTINF:-1 tvg-id="37" group-title="Kids" tvg-name="Gopal Bhar TV",37. Gopal Bhar TV
+https://live20.bozztv.com/giatvplayout7/giatv-209611/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="38" group-title="Kids" tvg-name="Motu Patlu",38. Motu Patlu
+https://live20.bozztv.com/giatvplayout7/giatv-209622/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="39" group-title="Kids" tvg-name="Doraemon TV",39. Doraemon TV
+https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="40" group-title="Kids" tvg-name="Tom & Jerry",40. Tom & Jerry
+https://live20.bozztv.com/giatvplayout7/giatv-208314/playlist.m3u8
+
+#EXTINF:-1 tvg-id="41" group-title="Kids" tvg-name="Cartoon Network",41. Cartoon Network
+https://bldcmprod-cdn.toffeelive.com/cdn/live/cartoon_network_sd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="42" group-title="Kids" tvg-name="POGO",42. POGO
+https://bldcmprod-cdn.toffeelive.com/cdn/live/pogo_sd/playlist.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-name="Sony YAY",43. Sony YAY
+https://bldcmprod-cdn.toffeelive.com/cdn/live/sonyyay/playlist.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-name="Discovery Kids",44. Discovery Kids
+https://bldcmprod-cdn.toffeelive.com/cdn/live/discovery_kids/playlist.m3u8
